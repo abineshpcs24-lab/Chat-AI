@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Chat AI — Social Chat</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <div class="container">
+      <header class="site-header">
+        <div class="brand">Chat AI</div>
+        <nav class="nav">
+          <a href="#">Home</a>
+          <a href="#chat">Chat</a>
+          <a href="#social">Social</a>
+        </nav>
+      </header>
+
+      <main>
+        <section class="hero">
+          <h1>Chat AI — Connect across social platforms</h1>
+          <p>Quickly prototype chat interactions and share to any social network.</p>
+          <a class="btn" href="#chat">Open chat</a>
+        </section>
+
+        <!-- Removed metric cards; replaced by chat examples below -->
+
+        <section id="chat" class="card" aria-label="chat">
+          <div class="top">Live Chat <span class="tag">AI</span></div>
+          <div class="chat">
+            <ul class="messages" id="messages">
+              <li class="message ai">Hello — I am Chat AI. Ask me anything or share to social.</li>
+              <li class="message user">Hi — what's the weather like today?</li>
+              <li class="message ai">Currently it's sunny with a high of 72°F. Would you like clothing suggestions?</li>
+              <li class="message user">Yes, please recommend an outfit for a casual meetup.</li>
+              <li class="message ai">Try a lightweight jacket, a plain tee, dark jeans, and comfortable sneakers.</li>
+            </ul>
+            <form id="chat-form">
+              <input id="chat-input" placeholder="Type a message..." autocomplete="off" />
+              <button class="btn" type="submit">Send</button>
+            </form>
+          </div>
+        </section>
+
+        <section id="social" class="card" aria-label="social">
+          <div class="top">Share</div>
+          <div class="social-links">
+            <a href="#" aria-label="Share on X">🐦 X</a>
+            <a href="#" aria-label="Share on Facebook">📘 Facebook</a>
+            <a href="#" aria-label="Share on Instagram">📸 Instagram</a>
+            <a href="#" aria-label="Share on LinkedIn">🔗 LinkedIn</a>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer">© 2026 SAAS — Built with care</footer>
+    </div>
+  </body>
+</html>
